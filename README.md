@@ -1,5 +1,7 @@
 # Ultimate Text To Speech Generator With Voice Cloning
 
+**Full guide, chapter notes and transcript on furkangozukara.com:** [IndexTTS 2.5 Premium Guide: Voice Cloning, Training & Audiobooks](https://furkangozukara.com/apps/indextts-2-5-premium-guide-voice-cloning-training-audiobooks/)
+
 **Version 1.3 — IndexTTS 2.5, OmniVoice and AuK.** Choose the speech model in the header; a new installation opens on OmniVoice. The application restores its settings across generation, batch, datasets, training, checkpoint grids and performance controls; universal presets remember every model's profile. Existing presets continue to work.
 
 AuK (Tencent) clones voices, designs voices from a plain description, speaks a fine-tuned voice without a reference, and edits, restores and separates recordings in its own **AuK Audio Editing** tab. It runs in BF16 or ConvRot INT8 from 6 GB cards up and supports full, LoRA and DoRA fine-tuning. See [AuK generation, editing, memory tiers and training](docs/AUK.md).
