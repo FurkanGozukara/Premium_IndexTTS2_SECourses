@@ -16,6 +16,8 @@
 > **Made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[Ultimate TTS: Voice Cloning & Training App With IndexTTS 2.5 & OmniVoice](https://www.patreon.com/posts/139297407)**
 >
 > Not a member, or want to use it in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Built on: [index-tts/index-tts](https://github.com/index-tts/index-tts)
 
 Ultimate TTS reads your scripts and subtitles aloud in any voice you have a clean recording of. On an RTX 5090, IndexTTS 2.5 made 31 seconds of speech in 18 seconds from a 14.6 second sample.
 
