@@ -1,3 +1,91 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# Ultimate TTS: Voice Cloning and Training With IndexTTS 2.5 and OmniVoice
+
+**Clone a voice from a short clip, narrate whole chapters and train your own voice on your PC, with IndexTTS 2.5, OmniVoice and Tencent AuK in one app.**
+
+<a href="https://www.patreon.com/posts/139297407"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="Ultimate TTS: Voice Cloning &amp; Training App With IndexTTS 2.5 &amp; OmniVoice"></a>
+<a href="https://furkangozukara.com/apps/ultimate-tts-voice-cloning-training-app-with-indextts-2-5-omnivoice/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=ivppvgjqAtg"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **Made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[Ultimate TTS: Voice Cloning & Training App With IndexTTS 2.5 & OmniVoice](https://www.patreon.com/posts/139297407)**
+>
+> Not a member, or want to use it in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+
+Ultimate TTS reads your scripts and subtitles aloud in any voice you have a clean recording of. On an RTX 5090, IndexTTS 2.5 made 31 seconds of speech in 18 seconds from a 14.6 second sample.
+
+IndexTTS 2.5, OmniVoice and AuK are open models from their own teams. SECourses built the app around them: the interface, take selection, long narration, dataset preparation, voice training and low VRAM modes. The installers and the model downloads come with the Patreon post.
+
+## What you get
+
+- Three speech models, chosen in the header, each with its own settings
+- OmniVoice speaks more than 600 languages
+- Take quality: Whisper checks several takes and the app keeps the best one
+- LoRA, DoRA and full fine-tuning from your own recordings
+- Subtitles to timed speech, and an MP4 with your picture
+- Voice design from a sentence and 23 audio editing tasks with AuK
+- GPU presets from 6 GB to 32 GB
+- Batch folders of scripts, pause tags and a pronunciation dictionary
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=ivppvgjqAtg"><img src="https://img.youtube.com/vi/ivppvgjqAtg/maxresdefault.jpg" width="100%" alt="Speak 600+ Languages with a Cloned AI Voice: Ultimate TTS and OmniVoice on Windows"></a><br><a href="https://www.youtube.com/watch?v=ivppvgjqAtg"><b>Speak 600+ Languages with a Cloned AI Voice: Ultimate TTS and OmniVoice on Windows</b></a><br><a href="https://furkangozukara.com/videos/i-trained-my-own-ai-voice-on-my-pc-and-users-rate-it-above-elevenlabs/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=jf5IlYaJvdc"><img src="https://img.youtube.com/vi/jf5IlYaJvdc/maxresdefault.jpg" width="100%" alt="Narrate a Whole Story in Your Own Voice: IndexTTS 2.5 Long-Form Text to Speech"></a><br><a href="https://www.youtube.com/watch?v=jf5IlYaJvdc"><b>Narrate a Whole Story in Your Own Voice: IndexTTS 2.5 Long-Form Text to Speech</b></a><br><a href="https://furkangozukara.com/videos/make-your-voice-say-words-you-never-recorded-indextts-2-5-voice/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=YbgFVKWB7hs"><img src="https://img.youtube.com/vi/YbgFVKWB7hs/maxresdefault.jpg" width="100%" alt="IndexTTS2 Just Got a 1-Click App: Instant Voice Cloning and Long Text to Speech"></a><br><a href="https://www.youtube.com/watch?v=YbgFVKWB7hs"><b>IndexTTS2 Just Got a 1-Click App: Instant Voice Cloning and Long Text to Speech</b></a><br><a href="https://furkangozukara.com/videos/this-video-s-narration-is-a-cloned-voice-indextts2-0-shot-voice/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [Ultimate TTS: Voice Cloning & Training App With IndexTTS 2.5 & OmniVoice](https://furkangozukara.com/apps/ultimate-tts-voice-cloning-training-app-with-indextts-2-5-omnivoice/): Ultimate Text to Speech Generator clones any voice from a short clip and trains your own voice; IndexTTS 2.5 made 31 s of speech in 18 s on an RTX 5090.
+- [Best Local TTS Voice Cloning in 2026 With IndexTTS 2.5, OmniVoice and AuK](https://furkangozukara.com/guides/best-local-tts-voice-cloning/): Best local TTS voice cloning 2026 options compared, with IndexTTS 2.5, OmniVoice and AuK for cloning and training, RVC for conversion, and GPUs from 6 GB.
+- [Local ElevenLabs Alternative: Voice Cloning, TTS, Transcription and AI Music on Your Own GPU](https://furkangozukara.com/guides/elevenlabs-alternative-local-voice-cloning-tts/): Looking for an ElevenLabs alternative? Run voice cloning, offline text to speech, transcription, music and lip sync locally on your own GPU. Apps and speeds.
+- [Ultimate TTS Tutorial: Voice Training & Cloning in 600+ Languages](https://furkangozukara.com/apps/ultimate-tts-tutorial-voice-training-cloning-in-600-languages/): Ultimate TTS full Windows tutorial covering voice cloning, automatic take selection, multilingual speech and OmniVoice full fine-tuning in 600+ languages.
+- [AI Text to Speech (TTS), Voice Cloning & Speech to Text Tutorials](https://furkangozukara.com/playlists/tts-tutorials/): Generate natural speech from text and clone a voice from a short sample on your own PC.
+- [Voice, Text-to-Speech, Transcription and Music AI](https://furkangozukara.com/topics/voice-tts-music/): Ultimate TTS and voice cloning, IndexTTS, RVC, Whisper-WebUI transcription, ACE-Step and LeVo song generators, MMAudio and other audio apps.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Ultimate TTS Tutorial: Voice Training & Cloning in 600+ Languages](https://www.patreon.com/posts/171602864)**: Ultimate TTS full Windows tutorial covering voice cloning, automatic take selection, multilingual speech and OmniVoice full fine-tuning in 600+ languages. ([guide](https://furkangozukara.com/apps/ultimate-tts-tutorial-voice-training-cloning-in-600-languages/))
+- **[IndexTTS 2.5 Premium Guide: Voice Cloning, Training & Audiobooks](https://www.patreon.com/posts/168604730)**: IndexTTS 2.5 Premium guide to the SECourses voice cloning and generation app: long-form narration, LoRA/DoRA voice training, batches and low-VRAM setup. ([guide](https://furkangozukara.com/apps/indextts-2-5-premium-guide-voice-cloning-training-audiobooks/))
+- **[Whisper-WebUI Premium: Fast Speech to Text Transcription App, 1-Click](https://www.patreon.com/posts/145395299)**: Whisper-WebUI Premium turns video or audio into subtitles in 100 languages; its INT8 engine transcribed a 1 hour 29 minute lecture in 32 seconds. ([guide](https://furkangozukara.com/apps/whisper-webui-premium-fast-speech-to-text-transcription-app-1-click/))
+- **[RVC WebUI Premium: 1-Click Voice Conversion and Training App](https://www.patreon.com/posts/149104996)**: RVC WebUI Premium converts and trains voices, with real-time microphone voice changing, voice merging and batch folder processing, using under 4 GB VRAM. ([guide](https://furkangozukara.com/apps/rvc-webui-premium-1-click-voice-conversion-and-training-app/))
+
+## ❓ Questions and answers
+
+**Where do I get the Ultimate TTS installer?**
+
+From the [Ultimate TTS post on Patreon](https://www.patreon.com/posts/139297407). It installs with one click on Windows and has scripts for RunPod, SimplePod, Massed Compute and Linux.
+
+**Is there a local alternative to ElevenLabs?**
+
+Yes, this app runs on your own GPU. In our tests a voice trained with OmniVoice DoRA and take selection sounded better than ElevenLabs. Our [comparison guide](https://furkangozukara.com/guides/elevenlabs-alternative-local-voice-cloning-tts/) has the details.
+
+**How do I train my own voice?**
+
+Give the app your recordings or videos. It cuts and transcribes them, trains a LoRA, a DoRA or a full model, and lets you compare checkpoints in a grid. The [OmniVoice tutorial](https://www.youtube.com/watch?v=ivppvgjqAtg) shows the whole process.
+
+**How much VRAM does it need?**
+
+The presets start at 6 GB. INT8 models and block swap keep the memory use down.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+<!-- SECOURSES:END -->
+
 # Ultimate Text To Speech Generator With Voice Cloning
 
 **Full guide, chapter notes and transcript on furkangozukara.com:** [IndexTTS 2.5 Premium Guide: Voice Cloning, Training & Audiobooks](https://furkangozukara.com/apps/indextts-2-5-premium-guide-voice-cloning-training-audiobooks/)
